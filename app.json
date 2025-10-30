@@ -1,6 +1,7 @@
 {
   "expo": {
     "name": "lab2_mobileapplicationfinal",
+    "main": "App.jsx",
     "slug": "lab2_mobileapplicationfinal",
     "version": "1.0.0",
     "orientation": "portrait",
